@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Health & Wellness</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#bmi">BMI Calculator</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Stay Healthy, Stay Happy</h2>
+    <p>Your health is your greatest wealth.</p>
+</section>
+
+<section id="tips">
+    <h2>Daily Health Tips</h2>
+    <div class="card">
+        <ul>
+            <li>💧 Drink at least 8 glasses of water daily.</li>
+            <li>🥗 Eat fresh fruits and vegetables.</li>
+            <li>🏃 Exercise for 30 minutes every day.</li>
+            <li>😴 Sleep 7–8 hours every night.</li>
+            <li>🧘 Reduce stress through meditation.</li>
+        </ul>
+    </div>
+</section>
+    <section id="water">
+    <h2>💧 Water Intake Calculator</h2>
+
+    <div class="card">
+        <label>Enter Your Weight (kg)</label>
+        <input type="number" id="waterWeight">
+
+        <button onclick="calculateWater()">
+            Calculate Water Intake
+        </button>
+
+        <h3 id="waterResult"></h3>
+    </div>
+</section>
+<section id="healthcards">
+
+<h2>Health Categories</h2>
+
+<div class="cards">
+
+<div class="health-card">
+<h3>🥗 Healthy Diet</h3>
+<p>Eat fruits, vegetables and whole grains daily.</p>
+</div>
+
+<div class="health-card">
+<h3>🏃 Exercise</h3>
+<p>Exercise at least 30 minutes every day.</p>
+</div>
+
+<div class="health-card">
+<h3>💧 Hydration</h3>
+<p>Drink enough water to stay hydrated.</p>
+</div>
+
+<div class="health-card">
+<h3>😴 Sleep</h3>
+<p>Sleep 7–8 hours every night.</p>
+</div>
+
+<div class="health-card">
+<h3>🧘 Mental Health</h3>
+<p>Meditate and reduce stress regularly.</p>
+</div>
+
+<div class="health-card">
+<h3>❤️ Heart Care</h3>
+<p>Avoid smoking and eat a balanced diet.</p>
+</div>
+
+</div>
+
+</section>
+<section id="steps">
+
+<h2>🚶 Daily Step Counter Goal</h2>
+
+<div class="card">
+
+<label>Steps Walked Today</label>
+
+<input type="number" id="stepsInput">
+
+<button onclick="checkSteps()">
+Check Progress
+</button>
+
+<h3 id="stepsResult"></h3>
+
+<progress id="progressBar"
+value="0"
+max="10000">
+</progress>
+
+</div>
+
+</section>
+<section id="wellness">
+    <h2>🌿 Wellness Center</h2>
+
+    <!-- Sleep Tracker -->
+    <div class="card">
+        <h3>😴 Sleep Tracker</h3>
+
+        <label>Hours Slept Last Night</label>
+        <input type="number" id="sleepHours" min="0" max="24">
+
+        <button onclick="checkSleep()">Check Sleep</button>
+
+        <h3 id="sleepResult"></h3>
+    </div>
+
+    <br>
+
+    <!-- Mood Tracker -->
+    <div class="card">
+        <h3>😊 Mood Tracker</h3>
+
+        <select id="mood">
+            <option value="">Select Mood</option>
+            <option value="Happy">😊 Happy</option>
+            <option value="Calm">😌 Calm</option>
+            <option value="Tired">😴 Tired</option>
+            <option value="Sad">😔 Sad</option>
+            <option value="Stressed">😣 Stressed</option>
+        </select>
+
+        <button onclick="checkMood()">Save Mood</button>
+
+        <h3 id="moodResult"></h3>
+    </div>
+
+    <br>
+
+    <!-- Breathing Exercise -->
+    <div class="card">
+        <h3>🧘 Breathing Exercise</h3>
+
+        <p id="breathText">Click Start</p>
+
+        <button onclick="startBreathing()">Start</button>
+    </div>
+
+    <br>
+
+    <!-- Wellness Tip -->
+    <div class="card">
+        <h3>💡 Daily Wellness Tip</h3>
+
+        <button onclick="showTip()">Show Tip</button>
+
+        <p id="tipResult"></p>
+    </div>
+
+</section>
+<section id="checklist">
+
+    <h2>✅ Daily Health Checklist</h2>
+
+    <div class="card">
+
+        <label><input type="checkbox" class="task"> 🥛 Drink 8 Glasses of Water</label><br><br>
+
+        <label><input type="checkbox" class="task"> 🥗 Eat Healthy Food</label><br><br>
+
+        <label><input type="checkbox" class="task"> 🚶 Walk 10,000 Steps</label><br><br>
+
+        <label><input type="checkbox" class="task"> 🏃 Exercise for 30 Minutes</label><br><br>
+
+        <label><input type="checkbox" class="task"> 😴 Sleep 7–8 Hours</label><br><br>
+
+        <label><input type="checkbox" class="task"> 🧘 Meditate for 10 Minutes</label><br><br>
+
+        <button onclick="checkProgress()">
+            Check Progress
+        </button>
+
+        <h3 id="progressText"></h3>
+
+        <progress id="healthProgress" value="0" max="6"></progress>
+
+    </div>
+
+</section>
+
+
+<section id="bmi">
+    <h2>BMI Calculator</h2>
+
+    <div class="card">
+        <label>Weight (kg)</label>
+        <input type="number" id="weight">
+
+        <label>Height (m)</label>
+        <input type="number" step="0.01" id="height">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <h3 id="result"></h3>
+    </div>
+</section>
+
+<section>
+    <h2>Healthy Habits Checklist</h2>
+
+    <div class="card">
+        <label><input type="checkbox"> Drink Water</label><br>
+        <label><input type="checkbox"> Exercise</label><br>
+        <label><input type="checkbox"> Eat Healthy</label><br>
+        <label><input type="checkbox"> Sleep Well</label><br>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Health & Wellness Website</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
